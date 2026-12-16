@@ -27,9 +27,9 @@
  - Hacking (4.1%)
 
 ### How to reach me:
- - ![Mail](mailto:itsjustWM@proton.me)
- - ![Instagram](www.instagram.com/onlyur_wm)
- - ![TikTok](www.tiktok.com/@ur_wm)
+ - [![Mail](/img/mail.svg))](mailto:itsjustWM@proton.me)
+ - [![Instagram](/img/instagram.svg)](www.instagram.com/onlyur_wm)
+ - [![TikTok](/img/tiktok.svg)](www.tiktok.com/@ur_wm)
 
 
 <!--
