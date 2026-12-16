@@ -1,4 +1,36 @@
-## Hi there 👋
+![Langs](/img/profile.png)
+## Hi! I´m here just learning!
+
+### Projects i´m working on:
+ - Exploring different Linux distros using  VM Ware.
+ - Learning a lot of things
+
+### Languages i speak:
+ - 🇪🇸 Español (Spanish, Native and my mother language).
+ - 🇬🇧 English (Fluent).
+ - 🇩🇪 Deutsch (German, B2).
+
+### Languages im learning:
+ - 🇷🇺 Ру́сский (Russian).
+ - 🇪🇸 Euskadi (Basque).
+   
+### i'm currently learning:
+ - Linux (89.7%)
+ - CSS (88.5%)
+ - Python (86.4%)
+ - HTML (85.1%)
+ - Javascript (35.3%)
+ - Bash (34.7%)
+ - React (23.1%)
+ - Piano (23.4%)
+ - Cybersecurity (21.1%)
+ - Hacking (4.1%)
+
+### How to reach me:
+ - mailto:itsjustWM@proton.me
+ - www.instagram.com/onlyur_wm
+ - www.tiktok.com/@ur_wm
+
 
 <!--
 **jmcrust09/jmcrust09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
